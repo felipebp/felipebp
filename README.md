@@ -1,23 +1,62 @@
-## Welcome to my space! 👋🚀
+<div align="center">
+  <h1>Hi there, I'm Felipe Barros! 👋</h1>
+  <p><strong>Data Science Student @ UFMS | Infrastructure & Data Analytics</strong></p>
+  <p>Turning raw public & operational data into actionable insights, predictive models, and resilient architectures.</p>
 
-Here you can find some piece what i am working now! Stay confortable to explore!
+  <a href="https://www.linkedin.com/in/phillbp" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:seu-email@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
-🛠️ If you want some useful scripts to solve daily problems you can check: [script-tools](https://github.com/felipebp/Script-Utils)
+---
 
-📊 Or maybe you would like to understand the power of implicit data in strategy decisions. So check that: [power_outage_analisys](https://github.com/felipebp/power_outage_analysis) & [monitoramento_neonatal](https://github.com/felipebp/monitoramento_neonatal)
-          
-  
-<!--
-**felipebp/felipebp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🎓 **Data Science** undergraduate at **Universidade Federal de Mato Grosso do Sul (UFMS)**.
+- 💻 Background in **IT Infrastructure, Linux Administration & Self-Hosted Environments**, bringing an end-to-end perspective from database deployment to analytical modeling.
+- 📊 Focused on **Exploratory Data Analysis (EDA), Statistical Modeling, SQL Optimization, and Machine Learning**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Languages & Data Processing**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+**Databases, Visualization & Infrastructure**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+#### 1. 👶🏽 [Neonatal Risk Monitoring & Predictive Model](https://github.com/felipebp/monitoramento_neonatal)
+End-to-end public health data science project analyzing ~595k birth records (DATASUS / SINASC & SIM, Ceará 2019–2024).
+- **Modeling:** Built a Logistic Regression pipeline (`ROC-AUC: 0.95`) with class balancing and Odds Ratio interpretability to stratify neonatal mortality risk.
+- **Deployment:** Interactive web dashboard built with **Streamlit** and backed by **PostgreSQL** for cohort exploration and individual risk assessment.
+
+#### 2. ⚡ [Power Outage Resilience Analysis](https://github.com/felipebp/power_outage_analysis)
+Exploratory and statistical analysis of Brazilian electrical grid interruptions (ANEEL dataset) evaluating energy resilience for infrastructure and datacenter installations in Northeast Brazil.
+- **Analytics:** Advanced **PostgreSQL** window functions and percentile distributions (`P90`/`P99`) to handle heavily skewed outage duration metrics.
+
+#### 3. 🛠️ [Script Tools](https://github.com/felipebp/script-tools)
+Collection of automation and utility scripts in Python and Shell designed to streamline daily sysadmin, data ingestion, and maintenance workflows.
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=felipebp&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipebp&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</div>
