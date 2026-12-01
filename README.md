@@ -47,8 +47,8 @@ End-to-end public health data science project analyzing ~595k birth records (DAT
 - **Modeling:** Built a Logistic Regression pipeline (`ROC-AUC: 0.95`) with class balancing and Odds Ratio interpretability to stratify neonatal mortality risk.
 - **Deployment:** Interactive web dashboard built with **Streamlit** and backed by **PostgreSQL** for cohort exploration and individual risk assessment.
 
-#### 2. ⚡ [Power Outage Resilience Analysis](https://github.com/felipebp/power_outage_analysis)
-Exploratory and statistical analysis of Brazilian electrical grid interruptions (ANEEL dataset) evaluating energy resilience for infrastructure and datacenter installations in Northeast Brazil.
+#### 2. ⚡ [Power Outage Resilience Analysis](https://github.com/felipebp/resiliencia_energetica)
+Exploratory and statistical analysis of Brazilian electrical grid interruptions (ANEEL dataset) evaluating energy resilience for critical services, like datacenters, industries and hospitals installations in Northeast Brazil.
 - **Analytics:** Advanced **PostgreSQL** window functions and percentile distributions (`P90`/`P99`) to handle heavily skewed outage duration metrics.
 
 #### 3. 🛠️ [Script Tools](https://github.com/felipebp/script-tools)
