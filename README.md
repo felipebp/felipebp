@@ -56,9 +56,3 @@ Collection of automation and utility scripts in Python and Shell designed to str
 
 ---
 
-<div>
-  <p align="center">
-    <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=felipebp&show_icons=true&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub Stats" />
-    <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipebp&layout=compact&theme=tokyonight&hide_border=true&card_width=420" alt="Top Languages" />
-  </p>
-</div>
