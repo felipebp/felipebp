@@ -44,7 +44,7 @@
 
 #### 1. 👶🏽 [Neonatal Risk Monitoring & Predictive Model](https://github.com/felipebp/monitoramento_neonatal)
 End-to-end public health data science project analyzing ~595k birth records (DATASUS / SINASC & SIM, Ceará 2019–2024).
-- **Modeling:** Built a Logistic Regression pipeline (`ROC-AUC: 0.95`) with class balancing and Odds Ratio interpretability to stratify neonatal mortality risk.
+- **Modeling:** Built a Logistic Regression pipeline (`ROC-AUC: 0.96`) with class balancing and Odds Ratio interpretability to stratify neonatal mortality risk.
 - **Deployment:** Interactive web dashboard built with **Streamlit** and backed by **PostgreSQL** for cohort exploration and individual risk assessment.
 
 #### 2. ⚡ [Power Outage Resilience Analysis](https://github.com/felipebp/resiliencia_energetica)
@@ -56,7 +56,9 @@ Collection of automation and utility scripts in Python and Shell designed to str
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=felipebp&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipebp&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+<div>
+  <p align="center">
+    <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api?username=felipebp&show_icons=true&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub Stats" />
+    <img align="top" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipebp&layout=compact&theme=tokyonight&hide_border=true&card_width=420" alt="Top Languages" />
+  </p>
 </div>
